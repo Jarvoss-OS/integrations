@@ -1,0 +1,11 @@
+{
+  "kind": "mcp",
+  "id": "catalogue-search",
+  "title": "Catalogue search",
+  "summary": "Example SDK adapter: a read operation and an approval-gated enquiry operation over a product catalogue.",
+  "version": "0.1.0",
+  "license": "MIT",
+  "author": "Jarvoss contributors",
+  "permissions": ["catalogue:read", "catalogue:enquire"],
+  "source": { "type": "local", "package": "jarvoss-example-catalogue-search" }
+}
