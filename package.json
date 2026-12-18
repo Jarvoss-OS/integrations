@@ -1,0 +1,11 @@
+{
+  "name": "jarvoss-integrations",
+  "private": true,
+  "license": "Apache-2.0",
+  "scripts": {
+    "start": "node examples/adapters/catalogue-search/serve.js"
+  },
+  "dependencies": {
+    "@jarvoss/adapter-sdk": "github:AiBadgr/sdk#1ea7048f9c7d69ec5f8b47d015a3c532b9b81852"
+  }
+}

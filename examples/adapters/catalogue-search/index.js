@@ -2,7 +2,7 @@
 // Example Jarvoss adapter: search an external catalogue and send an enquiry about an item.
 // A catalogue can hold products, services, people, jobs, events or equipment: nothing here depends on an industry.
 // Run it: node examples/adapters/catalogue-search/serve.js   (then connect http://127.0.0.1:4010 in Jarvoss Settings > Connections > Provider APIs)
-const { defineAdapter } = require("../../../packages/adapter-sdk");
+const { defineAdapter } = require("@jarvoss/adapter-sdk");
 
 const CATALOGUE = [
   { id: "c1", title: "Wedding photography, full day", kind: "service", region: "Brisbane", price: 3000 },

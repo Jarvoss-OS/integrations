@@ -1,6 +1,6 @@
 # Jarvoss integrations
 
-The catalogue adapter exposes a read and an approval-gated enquiry operation. The SDK in `packages/adapter-sdk` is generated from the same source as the standalone SDK repository, so the example runs without installing dependencies.
+The catalogue adapter exposes a read and an approval-gated enquiry operation. The example uses the public [adapter SDK](https://github.com/Jarvoss-OS/sdk), the same package production Jarvoss installs. Run `npm install` first to fetch it.
 
 Set `EXAMPLE_ADAPTER_TOKEN` to a secret of your choice, then run:
 
